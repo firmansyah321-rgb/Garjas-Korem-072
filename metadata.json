@@ -1,0 +1,8 @@
+{
+  "name": "Live Score Garjas",
+  "description": "Dashboard Dinamis dengan Auto-Scroll untuk Live Score kesamaptaan jasmani (Garjas)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
